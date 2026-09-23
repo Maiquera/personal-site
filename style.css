@@ -4,18 +4,20 @@
 
 /* ===== TOKENS ===== */
 :root {
-    --color-gold:        #FFD700;
-    --color-gold-dark:   #BF9F1C;
-    --color-green-mid:   #758D72;
-    --color-green-dark:  #577362;
-    --color-bg-dark:     #1B2A29;
-    --color-bg-light:    #D3DFD2;
-    --color-orange:      #EA9B4D;
-    --color-black:       #090909;
+    --color-gold: #FFD700;
+    --color-gold-dark: #BF9F1C;
+    --color-green-mid: #758D72;
+    --color-green-dark: #577362;
+    --color-bg-dark: #1B2A29;
+    --color-bg-light: #D3DFD2;
+    --color-orange: #EA9B4D;
+    --color-black: #090909;
 }
 
 /* ===== RESET ===== */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
@@ -80,7 +82,9 @@ header {
     padding-top: 2px;
 }
 
-.bar1, .bar2, .bar3 {
+.bar1,
+.bar2,
+.bar3 {
     width: 23px;
     height: 4px;
     background-color: var(--color-bg-light);
@@ -89,9 +93,17 @@ header {
     transition: 0.4s;
 }
 
-.menu-icon.change .bar1 { transform: translate(0, 7px) rotate(-45deg); }
-.menu-icon.change .bar2 { opacity: 0; }
-.menu-icon.change .bar3 { transform: translate(0, -7px) rotate(45deg); }
+.menu-icon.change .bar1 {
+    transform: translate(0, 7px) rotate(-45deg);
+}
+
+.menu-icon.change .bar2 {
+    opacity: 0;
+}
+
+.menu-icon.change .bar3 {
+    transform: translate(0, -7px) rotate(45deg);
+}
 
 /* ===== HOME ===== */
 #home {
@@ -169,12 +181,24 @@ h1 {
     animation: wave 2s ease-in-out infinite;
 }
 
-.icon-1 { animation-delay: 0s; }
-.icon-2 { animation-delay: 0.33s; }
+.icon-1 {
+    animation-delay: 0s;
+}
+
+.icon-2 {
+    animation-delay: 0.33s;
+}
 
 @keyframes wave {
-    0%, 100% { transform: translateY(0); }
-    50%       { transform: translateY(-6px); }
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
 }
 
 /* ===== WAVES SVG ===== */
@@ -187,18 +211,38 @@ h1 {
     transform: rotate(180deg);
 }
 
-.parallax > use {
+.parallax>use {
     animation: move-forever 25s cubic-bezier(.55, .5, .45, .5) infinite;
 }
 
-.parallax > use:nth-child(1) { animation-delay: -2s; animation-duration: 7s; }
-.parallax > use:nth-child(2) { animation-delay: -3s; animation-duration: 10s; }
-.parallax > use:nth-child(3) { animation-delay: -4s; animation-duration: 13s; }
-.parallax > use:nth-child(4) { animation-delay: -5s; animation-duration: 20s; }
+.parallax>use:nth-child(1) {
+    animation-delay: -2s;
+    animation-duration: 7s;
+}
+
+.parallax>use:nth-child(2) {
+    animation-delay: -3s;
+    animation-duration: 10s;
+}
+
+.parallax>use:nth-child(3) {
+    animation-delay: -4s;
+    animation-duration: 13s;
+}
+
+.parallax>use:nth-child(4) {
+    animation-delay: -5s;
+    animation-duration: 20s;
+}
 
 @keyframes move-forever {
-    0%   { transform: translate3d(-90px, 0, 0); }
-    100% { transform: translate3d(85px, 0, 0); }
+    0% {
+        transform: translate3d(-90px, 0, 0);
+    }
+
+    100% {
+        transform: translate3d(85px, 0, 0);
+    }
 }
 
 /* ===== SECTION HEADINGS ===== */
@@ -237,7 +281,7 @@ h2 {
     justify-content: space-evenly;
     gap: 24px;
     padding: 0 16px;
-    margin-top: 30px;
+    margin: 30px;
 }
 
 .card {
@@ -248,7 +292,7 @@ h2 {
     border-radius: 9px;
     border: 1px solid var(--color-green-dark);
     padding: 30px 16px;
-    background-color: rgba(255,255,255,0.05);
+    background-color: rgba(255, 255, 255, 0.05);
 }
 
 .tec_conteiner {
@@ -314,7 +358,7 @@ h2 {
     gap: 32px;
     padding: 0 16px;
     width: 100%;
-    max-width: 1100px;
+    max-width: 1290px;
 }
 
 .project-container {
@@ -346,11 +390,9 @@ h2 {
 
 /* ===== CONTACT ===== */
 #contact {
-    background: linear-gradient(
-        to bottom, 
-        var(--color-bg-dark) 0%, 
-        var(--color-green-mid) 50% 
-    );
+    background: linear-gradient(to bottom,
+            var(--color-bg-dark) 0%,
+            var(--color-green-mid) 50%);
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -446,6 +488,7 @@ footer .waves {
 
 /* ===== RESPONSIVE  ===== */
 @media (max-width: 768px) {
+
     /* Header */
     #logo {
         height: 22px;
